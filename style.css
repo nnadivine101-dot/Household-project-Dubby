@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: purple;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+/* ==========================================
+   2. UPDATED: FANCIFUL HEADER & NAV STYLES
+   ========================================== */
+header {
+  /* Elegant frosted glass effect (Glassmorphism) */
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+ 
+  padding: 1.25rem 5%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+ 
+  /* Soft, luxurious depth shadow */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03),
+              0 1px 0px rgba(0, 0, 0, 0.05);
+             
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+/* Fanciful Brand Styling */
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 4px; /* Gives it an upscale, premium look */
+  background: linear-gradient(135deg, #028090, #00a896, #007cc7);
+ -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; /* Beautiful gradient color text */
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+/* Soft Subtitle text */
+header p {
+  font-size: 0.8rem;
+  color: #8b94a0;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+/* Nav Menu Container */
+header nav {
+  display: flex;
+  gap: 2rem;
+  margin-top: 0.75rem;
+}
+
+/* Fanciful Nav Menu Links */
+header nav a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  position: relative; /* Essential for the animated underline */
+  padding: 0.25rem 0;
+  transition: color 0.3s ease;
+}
+
+/* Fanciful Hover Effect: Animated Sliding Underline */
+header nav a::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(90deg,violet);
+  transform-origin: bottom right;
+  transition: transform 0.3s ease-out;
+}
+
+header nav a:hover {
+  color: gold;
+}
+
+header nav a:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* Desktop Polish Adjustment */
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    height: 85px;
+    padding: 0 8%; /* Slightly wider padding for luxury layout */
+  }
+ 
+  /* Keeps subtitle visible but elegantly tucked beneath the logo on desktop */
+  header .brand-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+ 
+  header p {
+    display: block;
+    margin-top: -2px;
+  }
+
+  header nav {
+    margin-top: 0;
+  }
+
+  #home {
+    margin-top: 85px; /* Matches the new fancy header height */
+  }
+}
+
+
+
+/* HERO SECTION */
+
+#home {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f7f2ff;
+}
+
+#home h2 {
+    font-size: 32px;
+    color: purple;
+    margin-bottom: 10px;
+}
+
+#home img {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+#home p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 16px;
+}
+
+/* BUTTONS */
+
+button {
+    background: purple;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: gold;
+    color: black;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 50px 20px;
+}
+
+/* ABOUT */
+
+#about {
+    background: white;
+    text-align: center;
+}
+
+#about img {
+    width: 60%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#about h2 {
+    color: purple;
+    margin-bottom: 10px;
+}
+
+/* PRODUCTS */
+
+#products {
+    background: #f7f2ff;
+    text-align: center;
+}
+
+#products h2 {
+    color: purple;
+    margin-bottom: 30px;
+}
+
+#products article {
+    display: inline-block;
+    width: 250px;
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+#products article:hover {
+    transform: translateY(-5px);
+    border: 1px solid gold;
+}
+
+#products img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* SERVICES */
+
+#services {
+    text-align: center;
+    background: white;
+}
+
+#services ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#services li {
+    padding: 8px;
+    font-size: 16px;
+}
+
+/* CONTACT */
+
+#contact {
+    background: #f7f2ff;
+    text-align: center;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+
+footer {
+    background: purple;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+footer h3 {
+    color: gold;
+}
